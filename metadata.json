@@ -1,0 +1,5 @@
+{
+  "name": "AI Business Pitch Generator",
+  "description": "An AI-powered tool that transforms your startup ideas into a complete, professional business pitch using the Gemini API, perfect for hackathons, pitch fests, and investor meetings.",
+  "requestFramePermissions": []
+}
